@@ -1,0 +1,15 @@
+build/
+build_vivado/
+build_*/
+xsim.dir/
+*.jou
+*.backup.log
+*.wdb
+*.vcd
+*.saif
+__pycache__/
+*.pyc
+*.bit
+*.dcp
+core
+core.*

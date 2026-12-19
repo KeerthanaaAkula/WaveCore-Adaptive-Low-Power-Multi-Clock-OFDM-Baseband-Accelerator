@@ -1,0 +1,5 @@
+"fft_size","architecture","wns_ns","tns_ns","setup_failing_endpoints","whs_ns","ths_ns","hold_failing_endpoints","luts","registers","lutram_luts","bram_tiles","dsps","nominal_last_input_to_last_output_ns"
+"64","baseline","-4.883","-324.124","87","0.100","0.000","0","1129","369","44","0.5","8","4525"
+"128","baseline","-4.954","-304.341","70","0.100","0.000","0","1178","375","88","0.5","8","10285"
+"64","pipelined","0.425","0.000","0","0.099","0.000","0","1080","401","44","0.5","8","6445"
+"128","pipelined","0.524","0.000","0","0.100","0.000","0","1122","405","88","0.5","8","14765"

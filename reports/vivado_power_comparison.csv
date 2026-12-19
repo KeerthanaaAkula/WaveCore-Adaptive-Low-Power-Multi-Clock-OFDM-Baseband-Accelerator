@@ -1,0 +1,5 @@
+"architecture","profile","observation_ms","checked_frames","static_mw","dynamic_mw","total_mw","dynamic_microjoules_per_checked_frame","operand_capture_cycles","saif_net_matches","design_nets","confidence"
+"baseline","continuous","2","128","68","27","95","0.421875","132764","669","2704","Medium"
+"baseline","hold","2","128","68","26","94","0.40625","24768","669","2704","Medium"
+"pipelined","continuous","2","128","68","24","93","0.375","157432","689","2722","Medium"
+"pipelined","hold","2","128","68","23","92","0.359375","24768","689","2722","Medium"
